@@ -1,7 +1,8 @@
 package exercises.equality;
 
 import java.util.Collection;
-
+import java.util.HashSet;
+import java.util.Set;
 /**
  * ՎԱՐԺՈՒԹՅՈՒՆ 2. HashSet-ը և կրկնվող Product-ները։
  *
@@ -22,6 +23,7 @@ public final class ProductCatalog {
      */
     public static int countDistinct(Collection<Product> products) {
         // TODO EQL-3: Իրականացրու և ջնջիր հետևյալ տողը
-        throw new UnsupportedOperationException("TODO EQL-3: countDistinct");
+        Set<Product> unique = new HashSet<>(products);
+        return unique.size();
     }
 }
